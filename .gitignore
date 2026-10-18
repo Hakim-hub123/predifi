@@ -16,3 +16,5 @@ security-audit-report.md
 
 # Kiro IDE workspace metadata
 .kiro/
+config.bat
+node_modules
